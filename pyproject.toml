@@ -1,0 +1,27 @@
+[project]
+name = "rag-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Devadutt10", email = "117074803+Devadutt10@users.noreply.github.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.0",
+    "ipykernel>=7.3.0",
+    "langchain>=1.4.10",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.7.7",
+    "pymupdf>=1.28.2",
+    "pypdf>=7.1.1",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+rag-tutorial = "rag_tutorial:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

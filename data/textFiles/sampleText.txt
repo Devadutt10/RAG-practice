@@ -1,0 +1,38 @@
+
+Artificial Intelligence and Machine Learning
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines capable of performing tasks that typically require human intelligence.
+
+Machine Learning is a subset of Artificial Intelligence. It allows computers to learn patterns from data and make predictions without being explicitly programmed for every task.
+
+There are three major types of Machine Learning:
+
+1. Supervised Learning
+Supervised learning uses labelled datasets to train models. Examples include spam detection, house price prediction, and image classification.
+
+2. Unsupervised Learning
+Unsupervised learning works with unlabelled data. It identifies hidden patterns and groups within datasets. Clustering is a common example.
+
+3. Reinforcement Learning
+Reinforcement learning involves an agent learning through interactions with an environment. The agent receives rewards or penalties based on its actions.
+
+Applications of Artificial Intelligence:
+
+- Healthcare: AI helps doctors analyse medical images and assist in diagnosis.
+- Finance: AI is used for fraud detection and risk assessment.
+- Education: AI enables personalised learning and automated tutoring.
+- Transportation: AI powers autonomous driving systems.
+
+Large Language Models (LLMs)
+
+Large Language Models are AI models trained on enormous amounts of text data. They can understand and generate human-like language.
+
+Retrieval-Augmented Generation (RAG)
+
+RAG is a technique that combines information retrieval with text generation. It allows an LLM to retrieve relevant information from external knowledge sources before generating an answer.
+
+A typical RAG pipeline consists of document loading, text splitting, embedding generation, vector storage, retrieval, and answer generation.
+
+Conclusion
+
+Artificial Intelligence is transforming many industries. Machine Learning, Deep Learning, and Large Language Models are important technologies driving this transformation.
